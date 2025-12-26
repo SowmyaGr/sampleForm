@@ -1,0 +1,30 @@
+
+
+h3, title{
+    background-color: #33d6ff;
+    text-decoration-color: #4da6ff;
+}
+
+.main-contanier {
+    width: 50%;
+    background: lightgray;
+    /* margin-left: 25%; */
+    margin: auto;
+    padding: 20px;
+}
+
+label{
+    font-size: 14px !important;
+    font-family: "Times New Roman", Times, serif;
+    font-weight: bold;
+}
+
+span{
+    font-size: 14px !important;
+    font-family: "Times New Roman", Times, serif;
+    font-style: italic;
+}
+
+.container2 .sparedWorkorder{
+    margin: 10px;;
+}
